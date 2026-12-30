@@ -1,5 +1,5 @@
 # SQL_RETAIL_SALES
-project name = Sql retail sales 
+project name = SQL retail sales 
 Dataset = sql-Reatail sales analysis_utf.csv
 
 projects overview:
